@@ -1,5 +1,9 @@
 # Notes de version
 
+## 1.1.1 — QR code Bitcoin
+
+- Correctif : le QR code de don Bitcoin contient l'adresse seule au lieu de l'URI `bitcoin:…`, que des wallets lisaient puis refusaient. Paquet commun-crypto passé de `v1.0.0` à `v1.3.1` (commun D-012).
+
 ## 1.1.0 — Euros ou dollars
 
 - Devise au choix pour tout le scénario : euro ou dollar (USDC, comme sur Binance). Libellés, résultats, graphique, CSV, résumé et lien de partage suivent la devise.
